@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Quer namorar comigo?</title>
+  <style>
+    body {
+      background-color: #ff0421;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    h1 {
+      color: #000000;
+      font-size: 40px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      margin: 10px;
+      cursor: pointer;
+      
+    }
+
+    #sim {
+      background-color: #1e1e1f;
+      color: white;
+    }
+
+    #nao {
+      background-color: gray;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>❤️ Quer namorar comigo? ❤️</h1>
+
+  <button id="sim" onclick="aceitou()">SIM 💖</button>
+  <button id="nao" onmouseover="foge()">NÃO 😢</button>
+
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quer namorar comigo?</title>
+
+<style>
+  body {
+    background-color: #ffdde1;
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+  }
+
+  h1 {
+    color: #d6336c;
+    font-size: 28px;
+  }
+
+  button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+  }
+
+  #sim {
+    background-color: #ff4d6d;
+    color: white;
+  }
+
+  #nao {
+    background-color: gray;
+    color: white;
+    position: absolute;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>❤️ Quer namorar comigo? ❤️</h1>
+
+<button id="sim" onclick="aceitou()">SIM 💖</button>
+<button id="nao" onclick="foge()">NÃO 😢</button>
+
+<script>
+function aceitou() {
+  document.body.innerHTML = "<h1>😍 Agora você não tem mais escolha 😍</h1>";
+}
+
+function foge() {
+  let botao = document.getElementById("nao");
+
+  let largura = window.innerWidth - 120;
+  let altura = window.innerHeight - 60;
+
+  let x = Math.random() * largura;
+  let y = Math.random() * altura;
+
+  botao.style.left = x + "px";
+  botao.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
